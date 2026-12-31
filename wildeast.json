@@ -3,17 +3,14 @@
   "name": "The Wildeast",
   "description": "The Wildeast custom font",
   "main": {
-    "abc-regular": "TheWildeast",
-    "abc-medium": "TheWildeast",
-    "abc-semibold": "TheWildeast",
-    "abc-bold": "TheWildeast",
-    "ggsans-400": "TheWildeast",
-    "ggsans-500": "TheWildeast",
-    "ggsans-600": "TheWildeast",
-    "ggsans-700": "TheWildeast",
-    "ggsans-800": "TheWildeast"
-  },
-  "__sources": {
-    "TheWildeast": "https://github.com/badlydrawnlegos/discord-fonts/raw/refs/heads/main/The%20Wildeast.ttf"
+    "abc-regular": "https://github.com",
+    "abc-medium": "https://github.com",
+    "abc-semibold": "https://github.com",
+    "abc-bold": "https://github.com",
+    "ggsans-400": "https://github.com",
+    "ggsans-500": "https://github.com",
+    "ggsans-600": "https://github.com",
+    "ggsans-700": "https://github.com",
+    "ggsans-800": "https://github.com"
   }
 }
